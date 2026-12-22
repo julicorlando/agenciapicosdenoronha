@@ -1,0 +1,75 @@
+/* Public internal pages share the visual identity of the home page. */
+.inner-page{min-height:100vh;display:flex;flex-direction:column}
+.inner-page main{flex:1;min-width:0}
+.public-header{position:relative;z-index:4}
+.public-header nav a[aria-current=page]{color:var(--green);box-shadow:0 2px var(--green)}
+.page-hero{background:var(--deep);color:white;min-height:340px;display:flex;align-items:center;padding:54px 8%}
+.photo-hero{min-height:440px;background:linear-gradient(90deg,#062e2ee8 0%,#062e2e99 52%,#062e2e18 100%),var(--page-photo) center 52%/cover}
+.page-hero-inner{max-width:830px}
+.breadcrumb{font-size:14px;font-weight:700;color:#c4e8d7;display:inline-block;margin-bottom:14px}
+.page-hero h1{font-family:"Playfair Display",Georgia,serif;font-weight:500;line-height:1.08;letter-spacing:-.04em;font-size:clamp(40px,5.6vw,75px);margin:9px 0 16px;max-width:810px}
+.page-hero p{font-size:18px;color:#e0f0e6;max-width:650px;margin:0 0 20px}
+.page-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.page-hero .primary{background:#d8f4bc;color:var(--deep)}
+.page-hero .outline{border-color:#edf9ed;color:white}
+.page-help{font-size:14px}
+.footer-links{padding-right:110px}
+.language{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin:0 0 24px;font-size:13px;color:#60766b}
+.language select{padding:7px 9px}
+.guide-intro{padding-bottom:20px}
+.guide-intro p{max-width:900px;color:#526d64}
+.guide-section{padding-top:36px}
+.guide-card{display:flex;flex-direction:column}
+.guide-card .card-body{flex:1;display:flex;flex-direction:column;align-items:flex-start}
+.guide-card .card-body p{flex:1;min-height:0}
+.guide-card .outline{margin-top:8px}
+.guide-card .outline:hover,.page-form .outline:hover{background:var(--mint)}
+.info-tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px}
+.info-tile,.content-panel{background:white;border:1px solid var(--line);border-radius:12px;padding:24px}
+.info-tile h3{margin:0;font-size:19px;line-height:1.3}
+.info-tile p{color:#61786d;font-size:14px}
+.journey-panel{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:start;background:var(--deep);color:white;padding:38px;border-radius:14px}
+.journey-panel p{color:#d6e9de}
+.journey-panel .primary{background:#d8f4bc;color:var(--deep)}
+.page-form{display:grid;gap:15px}
+.page-form label{font-weight:700;font-size:14px;display:grid;gap:5px}
+.page-form input,.page-form select,.page-form textarea{width:100%;font:inherit;font-weight:400;color:var(--ink);background:white;border:1px solid #ccdcd3;border-radius:7px;padding:11px;min-width:0}
+.page-form textarea{resize:vertical;min-height:90px}
+.page-form .note{margin:0}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gallery-tile{color:var(--ink);text-align:left;display:flex;flex-direction:column;position:relative;overflow:hidden;min-width:0;padding:0;border:1px solid var(--line);background:white;border-radius:12px}
+.gallery-tile img,.gallery-video{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#d5e8dd}
+.gallery-tile img{transition:transform .25s}
+.gallery-tile:hover img{transform:scale(1.025)}
+.gallery-video{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;color:white;background:linear-gradient(145deg,#103b38,#007d70)}
+.gallery-video span:first-child{display:grid;place-items:center;border:1px solid #a9d8c4;border-radius:50%;width:58px;height:58px;font-size:21px}
+.gallery-caption{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:13px 15px;font-weight:700;width:100%}
+.gallery-caption span{color:var(--green)}
+.gallery-dialog{width:min(94%,1000px);max-height:94vh;background:#103b38;color:white;overflow:auto}
+.gallery-dialog-top,.gallery-dialog-controls{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px}
+.gallery-dialog-top h3{margin:0}
+.gallery-dialog button{color:white;background:#ffffff1c;border:1px solid #ffffff44;border-radius:7px;padding:8px 12px}
+.gallery-dialog-top button{font-size:23px;line-height:1}
+#galleryMedia{background:#071e1b;display:flex;justify-content:center;align-items:center;min-height:180px}
+#galleryMedia img,#galleryMedia video{max-width:100%;max-height:65vh;object-fit:contain;display:block}
+.contact-layout,.policy-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:32px;align-items:start}
+.policy-layout{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+.contact-layout h2{font-size:clamp(29px,3.2vw,42px);margin-top:0}
+.contact-details dt,.policy-summary dt{font-size:13px;font-weight:700;color:#637d73}
+.contact-details dd,.policy-summary dd{margin:4px 0 20px;overflow-wrap:anywhere}
+.contact-details dd a{color:var(--green);font-weight:700}
+.contact-details .hint{padding:20px;margin:20px 0 0}
+.contact-details .hint h3,.policy-summary h3{margin:0 0 8px}
+.policy-list{margin:0;padding-left:52px}
+.policy-list li{padding:13px 0 13px 4px;border-bottom:1px solid var(--line)}
+.policy-list li:last-child{border-bottom:0}
+.policy-list li::marker{color:var(--green);font-weight:700}
+.policy-list p{margin:0}
+.policy-summary .hint{margin-bottom:22px}
+.legal-section{max-width:900px}
+.legal-section .content-panel{line-height:1.8}
+.legal-section .content-panel a{color:var(--green);text-decoration:underline}
+.inner-page .tracking>h1{font-family:"Playfair Display",Georgia,serif;font-weight:500;color:var(--deep);font-size:clamp(32px,5vw,48px)}
+@media(max-width:950px){.info-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.page-hero{padding:45px 5%}.footer-links{padding-right:0}}
+@media(max-width:650px){.public-header nav{top:100%;box-shadow:0 9px 22px #153d3220}.public-header nav a[aria-current=page]{box-shadow:none}.page-hero{padding:38px 6%;min-height:280px}.photo-hero{min-height:370px;background-position:60% center}.page-hero p{font-size:16px}.page-hero h1{font-size:42px}.page-help{font-size:14px;padding:11px 16px}.footer-links{padding-bottom:28px}.contact-layout,.policy-layout,.journey-panel{grid-template-columns:1fr;gap:20px}.journey-panel,.content-panel{padding:20px}.policy-list{padding-left:42px}.gallery-grid{gap:10px}.gallery-caption{font-size:13px;padding:10px}.info-tiles{grid-template-columns:1fr}.language{justify-content:flex-start}.guide-intro{padding-bottom:10px}.guide-section{padding-top:26px}}
+@media(max-width:340px){.public-header .brand div{display:none}.gallery-grid{grid-template-columns:1fr}}

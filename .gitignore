@@ -1,14 +1,13 @@
-# vídeos grandes
+.DS_Store
+node_modules/
+.vercel/
+.env
+.env.*
+!.env.example
+public-static/
 *.MOV
 *.mov
 *.mp4
-
-# arquivos do sistema
-.DS_Store
 Thumbs.db
-
-# VS Code
 .vscode/
-
-# logs
 *.log
